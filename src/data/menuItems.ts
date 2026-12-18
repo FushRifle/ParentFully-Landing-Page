@@ -10,7 +10,7 @@ export const menuItems: IMenuItem[] = [
         url: "#contact"
     },
     {
-        text: "Blog",
+        text: "Blogs",
         url: "/blog"
     },
     {

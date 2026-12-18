@@ -1,4 +1,4 @@
-export const HOLO_BLOG_ID = '665abf97-b701-4a4c-805d-a6694e0c8f2e';
+export const HOLO_BLOG_ID = '48956fc1-9f89-4a40-bd14-175ad7e4f213';
 export const HOLO_EMBED_URL = `https://prod-api-holo-ai.fly.dev/public/seo/embed/${HOLO_BLOG_ID}.js`;
 
 export type HoloArticle = {
